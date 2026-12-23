@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEAT FOCUS | Pramod Himsara</title>
+<meta name="description" content="NEAT FOCUS - professional wedding, birthday, baby, graduation and event photography by Pramod Himsara.">
+<meta name="theme-color" content="#f4f4ec">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preload" as="image" href="images/wedding-cover.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="progress"></div>
+
+<nav id="nav">
+  <div class="logo" id="logo">NEAT FOCUS</div>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+  <ul id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Portfolio</a></li>
+    <li><a href="#contact" class="nav-cta">Book a Shoot</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="top">
+  <div class="corr" id="corr">
+    <svg class="tunnel" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 0 L40 38 M100 0 L60 38 M0 100 L40 62 M100 100 L60 62"/>
+      <rect x="40" y="38" width="20" height="24"/><rect x="28" y="27" width="44" height="46"/><rect x="14" y="14" width="72" height="72"/>
+    </svg>
+    <div class="world" id="world"></div>
+  </div>
+
+  <div class="hero-core">
+    <p class="hero-eyebrow"><span>Photography by Pramod Himsara</span></p>
+    <h1 aria-label="Neat Focus"><span aria-hidden="true">NEAT <span class="accent">FOCUS</span></span></h1>
+    <p class="hero-lead">Wedding, birthday, baby, graduation and event photography, kept for good.</p>
+    <div class="hero-btns">
+      <a href="#gallery" class="btn">View portfolio</a>
+      <a href="#contact" class="btn ghost">Book a shoot</a>
+    </div>
+    <p class="hint" id="hint"></p>
+  </div>
+</header>
+
+<div class="marquee"><div class="track">
+  <span>Weddings</span><span>Birthdays</span><span>Baby Shoots</span><span>Graduations</span><span>Events</span>
+  <span>Weddings</span><span>Birthdays</span><span>Baby Shoots</span><span>Graduations</span><span>Events</span>
+  <span>Weddings</span><span>Birthdays</span><span>Baby Shoots</span><span>Graduations</span><span>Events</span>
+  <span>Weddings</span><span>Birthdays</span><span>Baby Shoots</span><span>Graduations</span><span>Events</span>
+</div></div>
+
+<section id="about">
+  <div class="container about-grid">
+    <figure class="about-media reveal">
+      <div class="about-photo">
+        <img src="images/founder.jpg" alt="Pramod Himsara, founder of NEAT FOCUS" loading="lazy">
+      </div>
+      <figcaption><b>Pramod Himsara</b><span>Founder &amp; Photographer</span></figcaption>
+    </figure>
+    <div class="about-text reveal">
+      <span class="eyebrow">About</span>
+      <h2>Behind the lens at NEAT FOCUS</h2>
+      <p class="about-lead">Pramod Himsara is the founder of <strong>NEAT FOCUS</strong>, specializing in wedding, birthday, baby, graduation and event photography.</p>
+      <p>Every shoot combines creative storytelling with professional photography, to create memories that stay timeless.</p>
+      <div class="pillars">
+        <div><h3>Creative storytelling</h3><p>Every frame is composed to tell the story of your moment.</p></div>
+        <div><h3>Professional photography</h3><p>Polished, dependable results for every kind of occasion.</p></div>
+      </div>
+      <div class="about-cta">
+        <a class="btn" href="#contact">Book a shoot</a>
+        <a class="btn ghost" href="#gallery">View portfolio</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="sec-head reveal"><span class="eyebrow">Services</span><h2 class="section-title">What I <span class="accent">Capture</span></h2></div>
+    <div class="svc-list reveal">
+      <div class="svc-row" data-cat="weddings"><h3>Wedding Photography</h3><span class="svc-go">View work <i class="fas fa-arrow-right"></i></span></div>
+      <div class="svc-row" data-cat="birthdays"><h3>Birthday Shoots</h3><span class="svc-go">View work <i class="fas fa-arrow-right"></i></span></div>
+      <div class="svc-row" data-cat="baby"><h3>Baby Photography</h3><span class="svc-go">View work <i class="fas fa-arrow-right"></i></span></div>
+      <div class="svc-row" data-cat="graduation"><h3>Graduation Shoots</h3><span class="svc-go">View work <i class="fas fa-arrow-right"></i></span></div>
+      <div class="svc-row" data-cat="events"><h3>Event Photography</h3><span class="svc-go">View work <i class="fas fa-arrow-right"></i></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <div class="sec-head port-head reveal">
+      <div><span class="eyebrow">Portfolio</span><h2 class="section-title">Selected <span class="accent">Work</span></h2></div>
+      <p class="port-hint">Hover or tap a story to explore, then open the full gallery.</p>
+    </div>
+    <div class="panels" id="categoryGrid"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container contact-wrap reveal">
+    <span class="eyebrow">Contact</span>
+    <h2>Let's create something <span class="accent">timeless.</span></h2>
+    <p class="contact-sub">himsarapramodh@gmail.com &nbsp;·&nbsp; 0773138654</p>
+    <div class="cta-row">
+      <a class="btn" href="https://wa.me/94773138654" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      <a class="btn ghost" href="tel:0773138654"><i class="fas fa-phone"></i> Call</a>
+      <a class="btn ghost" href="mailto:himsarapramodh@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+    </div>
+    <div class="social-links">
+      <a href="https://www.facebook.com/share/1AtARwCyyX/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/nf_.photo" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/@nf.photo" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="year"></span> NEAT FOCUS · Pramod Himsara · <a href="#admin" id="ownerLink">Owner login</a></footer>
+
+<!-- Gallery popup -->
+<div class="gallery-popup" id="galleryPopup">
+  <div class="gallery-header">
+    <button id="galleryClose" aria-label="Back"><i class="fas fa-arrow-left"></i> Back</button>
+    <h2 id="galleryTitle"></h2>
+  </div>
+  <div class="gallery-grid" id="galleryGrid"></div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+  <img id="lbImg" alt="">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<!-- Owner panel: photos add / delete -->
+<div class="admin-modal" id="adminModal">
+  <div class="admin-box">
+    <button type="button" class="admin-x" id="adminClose" aria-label="Close">✕</button>
+
+    <div id="adminSetup" hidden>
+      <h3>Owner login</h3>
+      <p>Photo storage eka thawama connect karala naha. script.js eke SUPABASE_URL saha SUPABASE_KEY danna.</p>
+    </div>
+
+    <form id="adminLogin" hidden>
+      <h3>Owner login</h3>
+      <label for="adminEmail">Email</label>
+      <input type="email" id="adminEmail" autocomplete="username" required>
+      <label for="adminPass">Password</label>
+      <input type="password" id="adminPass" autocomplete="current-password" required>
+      <button class="btn" type="submit">Login</button>
+    </form>
+
+    <div id="adminPanel" hidden>
+      <h3>Add photos</h3>
+      <label for="adminCat">1. Category</label>
+      <select id="adminCat"></select>
+      <label for="adminFiles">2. Photos select karanna</label>
+      <input type="file" id="adminFiles" accept="image/*" multiple>
+      <button type="button" class="btn" id="adminAdd">3. Upload</button>
+      <button type="button" class="btn ghost" id="adminLogout">Logout</button>
+      <p class="admin-count" id="adminCount"></p>
+      <div class="admin-extra" id="adminExtra"></div>
+    </div>
+
+    <p class="admin-msg" id="adminMsg" role="status"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
