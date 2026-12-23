@@ -1,5 +1,5 @@
 /* ================= OWNER PANEL: photos upload / delete (Supabase) =================
-   Footer eke "Owner login" eken ho site.com/#admin walin open wenawa.
+   Logo eka 5 parak tap karanakota ho site.com/#admin walin open wenawa.
    Password eka code eke naha; Supabase account eken check wenawa. */
 (function(){
   const API = SUPABASE_URL.replace(/\/+$/, "");
@@ -107,7 +107,12 @@
 
   $("adminLogout").onclick = () => { keep(null); say(""); show(); };
   $("adminClose").onclick = close;
-  $("ownerLink").onclick = e => { e.preventDefault(); open(); };
+  // logo eka 5 parak ikmanata tap karanawanam owner login eka open wenawa (visitors ta kisima link ekak penne naha)
+  let taps = 0, tapTimer;
+  $("logo").addEventListener("click", () => {
+    taps++; clearTimeout(tapTimer); tapTimer = setTimeout(() => taps = 0, 1500);
+    if (taps >= 5){ taps = 0; open(); }
+  });
   addEventListener("hashchange", () => { if (location.hash === "#admin") open(); });
   addEventListener("keydown", e => { if (e.key === "Escape" && modal.classList.contains("active")) close(); });
   if (location.hash === "#admin") open();
